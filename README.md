@@ -20,7 +20,7 @@
 | 🎓 | 3rd Year BSIT Student |
 | 🏫 | University of Mindanao |
 | 📍 | Davao City, Philippines 🇵🇭 |
-| 💻 | Aspiring IT Professional |
+| 💻 | Aspiring IT Student |
 | 💌 | Passionate about creating and learning |
 
 </div>
