@@ -1,127 +1,122 @@
+
 <div align="center">
 
-# ✦ Hi, I'm Hazel 👋
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:B8324A,50:8B1E2D,100:4A101D&height=180&section=header&text=Hi,%20I'm%20Hazel%20♡&fontSize=42&fontColor=FFF5F3&animation=fadeIn&fontAlignY=45&desc=୨୧%203rd%20Year%20BSIT%20Student%20୨୧&descSize=16&descAlignY=68&descColor=FCE4E8" width="100%"/>
 
-### 3rd Year BSIT Student
+### 🎀 ୨୧ Welcome to my little corner of GitHub ୨୧
 
-<p>
-  <em>Building modern, functional, and beautiful digital experiences.</em>
-</p>
+*Building modern, functional, and beautiful digital experiences.*
+
+♡ ─────────────── ♡
+
+</div>
+
+## 🎀 About Me
+
+<div align="center">
+
+| ♡ | About |
+|:---:|:---|
+| 🎓 | 3rd Year BSIT Student |
+| 🏫 | University of Mindanao |
+| 📍 | Davao City, Philippines 🇵🇭 |
+| 💻 | Aspiring IT Professional |
+| 💌 | Passionate about creating and learning |
+
+</div>
+
+## 💌 Let's Connect!
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Gmail-8B1E2D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:palanghazelphonie00@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-B8324A?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/hnrhzle)
+[![GitHub](https://img.shields.io/badge/GitHub-4A101D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HazelPhoniePalang)
 
 </div>
 
 ---
 
+## 💻 Languages
+
 <div align="center">
 
-### ✧ About Me
-
-<table>
-<tr>
-<td align="center" width="50%">
-
-🎓 **3rd Year BSIT**
-University of Mindanao
-
-</td>
-<td align="center" width="50%">
-
-📍 **Davao City, Philippines 🇵🇭**
-
-</td>
-</tr>
-</table>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-B8324A?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-D65A70?style=for-the-badge&logo=javascript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-8B1E2D?style=for-the-badge&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-B8324A?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-4A101D?style=for-the-badge&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-D65A70?style=for-the-badge&logo=csharp&logoColor=white)
 
 </div>
 
 ---
 
+## 🧸 Frameworks & Libraries
+
 <div align="center">
 
-### ♡ Connect With Me
-
-[![Gmail](https://img.shields.io/badge/Email-D4AF6A?style=for-the-badge\&logo=gmail\&logoColor=0A122A)](mailto:palanghazelphonie00@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-C9A96E?style=for-the-badge\&logo=instagram\&logoColor=0A122A)](https://instagram.com/hnrhzle)
-[![GitHub](https://img.shields.io/badge/GitHub-B8A47E?style=for-the-badge\&logo=github\&logoColor=0A122A)](https://github.com/HazelPhoniePalang)
+![Laravel](https://img.shields.io/badge/Laravel-B8324A?style=for-the-badge&logo=laravel&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-8B1E2D?style=for-the-badge&logo=flutter&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-D65A70?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-4A101D?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 </div>
+
+---
+
+## 🛠️ Databases, Tools & Platforms
+
+<div align="center">
+
+![MySQL](https://img.shields.io/badge/MySQL-8B1E2D?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-B8324A?style=for-the-badge&logo=firebase&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-D65A70?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
 <br>
 
-## ✦ Languages
-
-<div align="center">
-
-![HTML5](https://img.shields.io/badge/HTML5-E6C98A?style=for-the-badge\&logo=html5\&logoColor=0A122A)
-![CSS3](https://img.shields.io/badge/CSS3-D4AF6A?style=for-the-badge\&logo=css3\&logoColor=0A122A)
-![JavaScript](https://img.shields.io/badge/JavaScript-C9A96E?style=for-the-badge\&logo=javascript\&logoColor=0A122A)
-![PHP](https://img.shields.io/badge/PHP-B8A47E?style=for-the-badge\&logo=php\&logoColor=0A122A)
-![Python](https://img.shields.io/badge/Python-D4AF6A?style=for-the-badge\&logo=python\&logoColor=0A122A)
-![Java](https://img.shields.io/badge/Java-C9A96E?style=for-the-badge\&logo=openjdk\&logoColor=0A122A)
-![C%23](https://img.shields.io/badge/C%23-E6C98A?style=for-the-badge\&logo=csharp\&logoColor=0A122A)
+![Apache](https://img.shields.io/badge/Apache-4A101D?style=for-the-badge&logo=apache&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-8B1E2D?style=for-the-badge&logo=vercel&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-B8324A?style=for-the-badge&logo=netlify&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-D65A70?style=for-the-badge&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-8B1E2D?style=for-the-badge&logo=canva&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-4A101D?style=for-the-badge&logo=adobephotoshop&logoColor=white)
 
 </div>
 
 ---
 
-## ✦ Frameworks & Libraries
+## 📊 GitHub Statistics
 
 <div align="center">
 
-![Laravel](https://img.shields.io/badge/Laravel-D4AF6A?style=for-the-badge\&logo=laravel\&logoColor=0A122A)
-![Flutter](https://img.shields.io/badge/Flutter-C9A96E?style=for-the-badge\&logo=flutter\&logoColor=0A122A)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-B8A47E?style=for-the-badge\&logo=tailwind-css\&logoColor=0A122A)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-E6C98A?style=for-the-badge\&logo=bootstrap\&logoColor=0A122A)
+<img src="https://github-readme-stats.vercel.app/api?username=HazelPhoniePalang&show_icons=true&theme=transparent&title_color=E88A9B&text_color=FCE4E8&icon_color=B8324A&border_color=8B1E2D&bg_color=1A0B10&count_private=true" width="49%" />
 
-</div>
-
----
-
-## ✦ Databases, Tools & Platforms
-
-<div align="center">
-
-![MySQL](https://img.shields.io/badge/MySQL-D4AF6A?style=for-the-badge\&logo=mysql\&logoColor=0A122A)
-![Firebase](https://img.shields.io/badge/Firebase-C9A96E?style=for-the-badge\&logo=firebase\&logoColor=0A122A)
-![SQL Server](https://img.shields.io/badge/SQL_Server-B8A47E?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=0A122A)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=HazelPhoniePalang&theme=dark&background=1A0B10&ring=E88A9B&fire=B8324A&currStreakLabel=FCE4E8&sideLabels=FCE4E8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=D99AA8&hide_border=true" width="49%" />
 
 <br>
 
-![Apache](https://img.shields.io/badge/Apache-D4AF6A?style=for-the-badge\&logo=apache\&logoColor=0A122A)
-![Vercel](https://img.shields.io/badge/Vercel-C9A96E?style=for-the-badge\&logo=vercel\&logoColor=0A122A)
-![Netlify](https://img.shields.io/badge/Netlify-B8A47E?style=for-the-badge\&logo=netlify\&logoColor=0A122A)
-![Figma](https://img.shields.io/badge/Figma-E6C98A?style=for-the-badge\&logo=figma\&logoColor=0A122A)
-![Canva](https://img.shields.io/badge/Canva-D4AF6A?style=for-the-badge\&logo=canva\&logoColor=0A122A)
-![Photoshop](https://img.shields.io/badge/Photoshop-C9A96E?style=for-the-badge\&logo=adobephotoshop\&logoColor=0A122A)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HazelPhoniePalang&layout=compact&theme=transparent&title_color=E88A9B&text_color=FCE4E8&icon_color=B8324A&border_color=8B1E2D&bg_color=1A0B10" width="55%" />
 
 </div>
 
 ---
 
-## ✦ GitHub Statistics
-
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=HazelPhoniePalang&show_icons=true&theme=transparent&title_color=D4AF6A&text_color=E6E0D4&icon_color=C9A96E&border_color=3A4058&bg_color=0A122A&count_private=true" width="49%" />
+### 🎀 A little profile detail 🎀
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=HazelPhoniePalang&theme=dark&background=0A122A&ring=D4AF6A&fire=C9A96E&currStreakLabel=E6E0D4&sideLabels=E6E0D4&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9AA0B5&hide_border=true" width="49%" />
+![Profile Views](https://komarev.com/ghpvc/?username=HazelPhoniePalang&style=for-the-badge&color=B8324A&label=♡+PROFILE+VIEWS)
 
 <br>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HazelPhoniePalang&layout=compact&theme=transparent&title_color=D4AF6A&text_color=E6E0D4&icon_color=C9A96E&border_color=3A4058&bg_color=0A122A" width="49%" />
+୨୧ ───────────────────── ୨୧
 
-</div>
+*Made with love, creativity, and a little bit of code.*
 
----
+**♡ Thanks for stopping by! ♡**
 
-<div align="center">
-
-### ✧ Profile
-
-![Profile Views](https://komarev.com/ghpvc/?username=HazelPhoniePalang\&style=for-the-badge\&color=D4AF6A\&label=PROFILE+VIEWS)
-
-<br><br>
-
-<sub>Designed & built with curiosity, creativity, and code.</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B8324A,100:4A101D&height=100&section=footer" width="100%"/>
 
 </div>
